@@ -42,3 +42,6 @@ class Solution {
 
     }
 }
+
+//  time O(n); one loop 
+//  space O(1); non memory space  use
